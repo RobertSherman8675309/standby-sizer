@@ -1,0 +1,22 @@
+{
+  "_README": "ILLUSTRATIVE placeholder loads for the Roberds pool complex — TYPICAL luxury values, NOT the real nameplates (those come from Ryan Hughes Design). This is the template: replace each item with the real spec (hp/fla, NEMA code_letter or lra, start_method, step) when the equipment schedule arrives. Numbers here only demonstrate the engine.",
+  "config": {
+    "dip_limit": 0.20,
+    "xdpp": 0.15,
+    "loading_target": 0.80,
+    "site_alt_ft": 15,
+    "amb_temp_c": 35,
+    "temp_ref_c": 25
+  },
+  "loads": [
+    {"name": "Pool heat-pump A",  "type": "motor", "phase": 3, "voltage": 460, "hp": 7.5, "code_letter": "G", "start_method": "DOL", "continuous": true, "step": 1},
+    {"name": "Pool heat-pump B",  "type": "motor", "phase": 3, "voltage": 460, "hp": 7.5, "code_letter": "G", "start_method": "soft_ss", "start_param": 300, "continuous": true, "step": 2},
+    {"name": "Spa heat-pump",     "type": "motor", "phase": 3, "voltage": 460, "hp": 5,   "code_letter": "G", "start_method": "DOL", "continuous": true, "step": 2},
+    {"name": "Lazy-river pump A",  "type": "vfd",   "phase": 3, "voltage": 460, "hp": 10,  "vfd_type": "pwm", "continuous": true, "step": 1},
+    {"name": "Lazy-river pump B",  "type": "vfd",   "phase": 3, "voltage": 460, "hp": 10,  "vfd_type": "pwm", "continuous": true, "step": 1},
+    {"name": "Pool filter pump",   "type": "motor", "phase": 1, "voltage": 240, "hp": 3,   "code_letter": "H", "start_method": "DOL", "continuous": true, "step": 3},
+    {"name": "Pavilion misc (resistive)", "type": "resistive", "phase": 1, "voltage": 240, "running_kw": 18, "continuous": true, "step": 1},
+    {"name": "Barn (resistive)",   "type": "resistive", "phase": 1, "voltage": 240, "running_kw": 24, "continuous": true, "step": 1},
+    {"name": "Landscape lighting", "type": "resistive", "phase": 1, "voltage": 240, "running_kw": 12, "continuous": true, "step": 1}
+  ]
+}

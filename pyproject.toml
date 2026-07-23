@@ -1,0 +1,12 @@
+[project]
+name = "standby-sizer"
+version = "0.1.0"
+description = "Deterministic standby-generator load calc & sizing (NEC 220 / NEMA MG-1 / IEEE 399). By GENERasic."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "GENERasic", email = "rcschwiebert@gmail.com" }]
+keywords = ["generator","genset","sizing","NEC","NEMA","load-calculation","kVA","motor-starting","standby-power"]
+
+[project.scripts]
+standby-sizer = "standby_sizer:main"
